@@ -1,4 +1,4 @@
-# Isomorphic-Table-Cards &middot; [![GitHub license](https://img.shields.io/github/license/evoluteur/meet-the-fans)](https://github.com/evoluteur/isomorphic-table-cards/blob/master/LICENSE)
+# Isomorphic-Table-Cards &middot; [![GitHub license](https://img.shields.io/github/license/evoluteur/isomorphic-table-cards)](https://github.com/evoluteur/isomorphic-table-cards/blob/master/LICENSE)
 
 Isomorphic-Table-Cards is a Javascript class for Table and Cards views with animated transitions on sorting, view toggle, and browser resizing.
 
